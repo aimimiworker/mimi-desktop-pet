@@ -45,7 +45,7 @@ jobs:
                   for asset in release["assets"]:
                       if asset["state"] != "uploaded":
                           continue
-                      if re.fullmatch(r"MimiSetup-[\d.]+\.exe|Mimi-[\d.]+-Windows-x64\.zip", asset["name"], re.I):
+                      if re.fullmatch(r"MimiSetup-1\.0(?:\.[0-3])?\.exe|MimiInstaller-[\d.]+\.exe|Mimi-[\d.]+-Windows-x64\.zip", asset["name"], re.I):
                           counts[asset["id"]] = asset["download_count"]
           if not counts:
               sys.exit("No release files returned. Keeping the last count.")
