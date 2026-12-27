@@ -1,0 +1,64 @@
+name: Mimi downloads
+
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mimi-downloads
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Count published Windows downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp 'repos/{owner}/{repo}/releases?per_page=100' > "$RUNNER_TEMP/releases.json"
+          python3 - "$RUNNER_TEMP/releases.json" <<'PY'
+          import json, re, sys
+          from pathlib import Path
+          pages = json.loads(Path(sys.argv[1]).read_text())
+          counts = {}
+          for page in pages:
+              for release in page:
+                  if release["draft"] or release["prerelease"]:
+                      continue
+                  for asset in release["assets"]:
+                      if asset["state"] != "uploaded":
+                          continue
+                      if re.fullmatch(r"MimiSetup-[\d.]+\.exe|Mimi-[\d.]+-Windows-x64\.zip", asset["name"], re.I):
+                          counts[asset["id"]] = asset["download_count"]
+          if not counts:
+              sys.exit("No release files returned. Keeping the last count.")
+          total = sum(counts.values())
+          print(f"{total} downloads across {len(counts)} release files")
+          for lang in ("en", "ru"):
+              path = Path(f"art/downloads-{lang}.svg")
+              svg = path.read_text(encoding="utf-8")
+              old = int(re.search(r'<text id="count"[^>]*>(\d+)</text>', svg)[1])
+              if total < old:
+                  sys.exit("Unexpected decrease. Check the release inventory.")
+              svg = svg.replace(f">{old}</text>", f">{total}</text>")
+              path.write_text(svg, encoding="utf-8")
+          PY
+      - name: Save only changed counters
+        run: |
+          git add -- art/downloads-en.svg art/downloads-ru.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh download totals'
+          git push origin HEAD:main
