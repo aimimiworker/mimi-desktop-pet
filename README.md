@@ -6,41 +6,36 @@
 A little 3D companion who rides on your windows and naps while you work.</p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.3/MimiSetup-1.0.3.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Download Mimi for Windows x64"></picture></a><br>
-  <strong>v1.0.3</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 22.1 MiB
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/MimiInstaller-1.0.4.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Download Mimi for Windows x64"></picture></a><br>
+  <strong>v1.0.4</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21.6 MiB
 </p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Installer and portable ZIP downloads across all stable releases, including automatic updates"><img src="art/downloads-en.svg" height="40" alt="Total Mimi downloads"></a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Installer and ZIP downloads. In-app updates excluded since 1.0.4."><img src="art/downloads-en.svg" height="40" alt="Total Mimi downloads"></a>
 </p>
 
 <details>
-<summary align="center"><picture><img src="art/updates-en.png" width="196" alt="What’s new in Mimi 1.0.3"></picture></summary>
+<summary align="center"><picture><img src="art/updates-en.png" width="196" alt="What’s new in Mimi 1.0.4"></picture></summary>
 
-### What’s new in 1.0.3
+### What’s new in 1.0.4
 
-- **Drag Mimi to another monitor.** Hold the left mouse button, drag her across the screen edge and release. Mimi remembers the monitor you leave her on.
-  - Dragging should work even if the screens use different scaling. I have one monitor, so I tested simulated layouts only. I haven’t tried it on two physical monitors yet.
-- **Auto-hiding taskbar.** When the taskbar slides away, Mimi drops to the bottom of the screen. When it returns, it gives her a little hop. Turn on **Reduce motion** to skip the bounce.
-- **Desktop visibility.** Mimi can recover if Windows hides her window when you show the desktop.
+**Automatic updates now use a separate download.** If you have updates enabled, Mimi will pick up this release on startup. Your settings stay the same.
 
-If Mimi still disappears after you close or minimize the last window, please [report it in GitHub Issues](https://github.com/aimimiworker/mimi-desktop-pet/issues). Include your Windows version, whether the taskbar hides automatically and what you did just before she disappeared.
-
-[Open the latest release →](https://github.com/aimimiworker/mimi-desktop-pet/releases/latest)
+The README counter includes downloads of the public installer and portable ZIP. It excludes in-app updates starting with 1.0.4. Earlier totals may include updates, and repeat downloads still count.
 
 </details>
 
 ## Meet Mimi
 
-1. If Mimi is running, choose **Quit** from her tray menu. Then run `MimiSetup-1.0.3.exe`.
+1. If Mimi is running, choose **Quit** from her tray menu. Then run `MimiInstaller-1.0.4.exe`.
 2. **Touch is on from the start.** Drag Mimi with the left mouse button or hold <kbd>Shift</kbd> while stroking her head.
 3. Left-click Mimi’s tray icon near the clock to adjust her size, language and sound levels. Open **Desktop → Updates** to manage automatic updates.
 
-**Windows may show an unknown publisher warning.** The installer and `Mimi.exe` use a self-signed development certificate. Keep Windows security enabled. [Check the SHA-256 hashes](SHA256SUMS.txt) · [Release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.3)
+**Windows may show an unknown publisher warning.** The installer and `Mimi.exe` use a self-signed development certificate. Keep Windows security enabled. [Check the SHA-256 hashes](SHA256SUMS.txt) · [Release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4)
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.3/Mimi-1.0.3-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Download the portable ZIP"></a><br>
-  No installation needed · 18.8 MiB
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/Mimi-1.0.4-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Download the portable ZIP"></a><br>
+  No installation needed · 18.3 MiB
 </p>
 
 For the portable edition, extract the **entire ZIP** and run `MimiDesk\Mimi.exe` inside the extracted folder.
@@ -87,41 +82,36 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 Она катается на окнах, тянется за курсором и дремлет рядом, пока ты работаешь.</p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.3/MimiSetup-1.0.3.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
-  <strong>v1.0.3</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 22,1 МиБ
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/MimiInstaller-1.0.4.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
+  <strong>v1.0.4</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21,6 МиБ
 </p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Загрузки установщика и ZIP за все стабильные релизы, включая автообновления"><img src="art/downloads-ru.svg" height="40" alt="Всего скачиваний Мими"></a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Загрузки установщика и ZIP. С версии 1.0.4 обновления из приложения исключены."><img src="art/downloads-ru.svg" height="40" alt="Всего скачиваний Мими"></a>
 </p>
 
 <details>
-<summary align="center"><picture><img src="art/updates-ru.png" width="196" alt="Что нового в Мими 1.0.3"></picture></summary>
+<summary align="center"><picture><img src="art/updates-ru.png" width="196" alt="Что нового в Мими 1.0.4"></picture></summary>
 
-### Что нового в 1.0.3
+### Что нового в 1.0.4
 
-- **Мими можно перетащить на другой монитор.** Зажми левую кнопку мыши, перенеси Мими через край экрана и отпусти. Мими запомнит выбранный монитор.
-  - Перенос должен работать даже при разном масштабе экранов. У меня один монитор, поэтому я проверил переходы только в симуляции. На двух физических мониторах пока не проверял.
-- **Автоскрытие панели задач.** Когда панель уезжает, Мими падает к нижнему краю экрана. При появлении панель слегка подбрасывает её. В режиме «Меньше движения» подскок отключён.
-- **Видимость на рабочем столе.** Если Windows скрывает окно Мими при показе рабочего стола, Мими снова появляется.
+**Мими теперь скачивает обновления отдельно.** Если автообновление включено, Мими проверит наличие новой версии при запуске. Все настройки сохранятся.
 
-Если Мими по-прежнему исчезает после закрытия или сворачивания последнего окна, [сообщи об этом в GitHub Issues](https://github.com/aimimiworker/mimi-desktop-pet/issues). Укажи версию Windows, включено ли автоскрытие панели задач и что произошло перед исчезновением.
-
-[Открыть последний релиз →](https://github.com/aimimiworker/mimi-desktop-pet/releases/latest)
+Счётчик в README учитывает загрузки публичного установщика и ZIP. Начиная с 1.0.4 обновления из приложения в сумму не входят. В статистике прошлых версий могут быть автообновления. Повторные скачивания учитываются.
 
 </details>
 
 ### Первое знакомство
 
-1. Если Мими запущена, выбери **«Выход»** в её меню в трее. Затем запусти `MimiSetup-1.0.3.exe`.
+1. Если Мими запущена, выбери **«Выход»** в её меню в трее. Затем запусти `MimiInstaller-1.0.4.exe`.
 2. **Касания включены с первого запуска.** Перетащи Мими левой кнопкой мыши или зажми <kbd>Shift</kbd> и погладь её по голове.
 3. Чтобы изменить размер, язык или громкость звуков, нажми левой кнопкой на значок Мими в трее рядом с часами. Управление автообновлением находится в разделе **«Рабочий стол → Обновления»**.
 
-**Windows может предупредить о неизвестном издателе.** Установщик и `Mimi.exe` подписаны самоподписанным сертификатом разработчика. Оставь защиту Windows включённой. [Сверить суммы SHA-256](SHA256SUMS.txt) · [Страница релиза](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.3)
+**Windows может предупредить о неизвестном издателе.** Установщик и `Mimi.exe` подписаны самоподписанным сертификатом разработчика. Оставь защиту Windows включённой. [Сверить суммы SHA-256](SHA256SUMS.txt) · [Страница релиза](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4)
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.3/Mimi-1.0.3-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Скачать переносную версию Мими в ZIP"></a><br>
-  Без установки · 18,8 МиБ
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/Mimi-1.0.4-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Скачать переносную версию Мими в ZIP"></a><br>
+  Без установки · 18,3 МиБ
 </p>
 
 Для запуска без установки распакуй **весь архив** и открой `MimiDesk\Mimi.exe` в распакованной папке.
