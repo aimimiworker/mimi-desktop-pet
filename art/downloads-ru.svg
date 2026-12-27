@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="273" height="40" viewBox="0 0 273 40" role="img">
-  <title>Всего скачиваний · 30</title>
+  <title>Всего скачиваний · 41</title>
   <rect x="1" y="2" width="271" height="37" rx="18.5" fill="#55382f" stroke="#ffebca" stroke-width="1.5"/>
   <rect x="3" y="3" width="267" height="32.5" rx="16" fill="#126f5b"/>
   <path d="M15 6.5 Q18 5.5 22 5.5 H251" stroke="#52ae90" stroke-linecap="round" fill="none"/>
@@ -13,6 +13,6 @@
   <rect x="203" y="7" width="62" height="25" rx="12.5" fill="#ffedcb"/>
   <g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">
     <text x="119" y="24.5" fill="#fff7e7">Всего скачиваний</text>
-    <text id="count" font-size="14.0" x="234" y="24.5" fill="#52332a">30</text>
+    <text id="count" font-size="14.0" x="234" y="24.5" fill="#52332a">41</text>
   </g>
 </svg>
