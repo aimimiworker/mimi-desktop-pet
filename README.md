@@ -6,8 +6,8 @@
 A little 3D companion who rides on your windows and naps while you work.</p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.0/MimiSetup-1.0.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Download Mimi for Windows x64"></picture></a><br>
-  <strong>v1.0</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21.5 MiB
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.1/MimiSetup-1.0.1.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Download Mimi for Windows x64"></picture></a><br>
+  <strong>v1.0.1</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21.6 MiB
 </p>
 
 <p align="center">
@@ -16,14 +16,14 @@ A little 3D companion who rides on your windows and naps while you work.</p>
 
 ## Meet Mimi
 
-1. Run `MimiSetup-1.0.exe`. If Mimi is already running, choose **Quit** from her tray menu first.
-2. Right-click Mimi’s icon near the clock and select **Enable touch**. On a fresh install, clicks pass through her until you turn this on.
-3. Left-click the same icon to change her size, switch languages or turn down just her footsteps.
+1. Run `MimiSetup-1.0.1.exe`. If Mimi is already running, choose **Quit** from her tray menu first.
+2. **Touch is on from the start.** Drag Mimi with the left mouse button or hold <kbd>Shift</kbd> while stroking her head.
+3. Left-click Mimi’s tray icon near the clock to adjust her size, language and sound levels.
 
-**Windows may show an unknown publisher warning.** The installer and `Mimi.exe` use a self-signed development certificate. Keep Windows security enabled. [Check the SHA-256 hashes](SHA256SUMS.txt) · [Release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.0)
+**Windows may show an unknown publisher warning.** The installer and `Mimi.exe` use a self-signed development certificate. Keep Windows security enabled. [Check the SHA-256 hashes](SHA256SUMS.txt) · [Release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.1)
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.0/Mimi-1.0-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Download the portable ZIP"></a><br>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.1/Mimi-1.0.1-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Download the portable ZIP"></a><br>
   No installation needed · 18.3 MiB
 </p>
 
@@ -49,6 +49,7 @@ For the portable edition, extract the **entire ZIP** and run `MimiDesk\Mimi.exe`
 <details>
 <summary><strong>Quick controls and troubleshooting</strong></summary>
 
+- **Clicks pass through Mimi.** Updates keep your preferences. Right-click her tray icon and select **Enable touch** to turn touch back on.
 - **She ignores the pointer.** Choose **Mode → Play** in the tray and enable **Touches → Call Mimi with the cursor** in settings. Leave **No initiative** and **Reduce motion** off.
 - **She falls past windows.** Turn off **Floor only (no window perching)** in the tray menu.
 - **You need to focus.** Right-click the tray icon to hide Mimi. You can bring her back from the same menu.
@@ -70,8 +71,8 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 Она катается на окнах, тянется за курсором и дремлет рядом, пока ты работаешь.</p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.0/MimiSetup-1.0.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
-  <strong>v1.0</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21,5 МиБ
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.1/MimiSetup-1.0.1.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
+  <strong>v1.0.1</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21,6 МиБ
 </p>
 
 <p align="center">
@@ -80,14 +81,14 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 
 ### Первое знакомство
 
-1. Запусти `MimiSetup-1.0.exe`. Если Мими уже работает, сначала выбери **«Выход»** в её меню в трее.
-2. Нажми правой кнопкой на значок Мими рядом с часами и выбери **«Разрешить касания Мими»**. При чистой установке щелчки по умолчанию проходят сквозь неё.
-3. Нажми левой кнопкой на тот же значок, чтобы поменять размер Мими, выбрать язык или сделать потише только шаги.
+1. Запусти `MimiSetup-1.0.1.exe`. Если Мими уже работает, сначала выбери **«Выход»** в её меню в трее.
+2. **Касания включены с первого запуска.** Перетащи Мими левой кнопкой мыши или зажми <kbd>Shift</kbd> и погладь её по голове.
+3. Чтобы изменить размер, язык или громкость звуков, нажми левой кнопкой на значок Мими в трее рядом с часами.
 
-**Windows может предупредить о неизвестном издателе.** Установщик и `Mimi.exe` подписаны самоподписанным сертификатом разработчика. Оставь защиту Windows включённой. [Сверить суммы SHA-256](SHA256SUMS.txt) · [Страница релиза](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.0)
+**Windows может предупредить о неизвестном издателе.** Установщик и `Mimi.exe` подписаны самоподписанным сертификатом разработчика. Оставь защиту Windows включённой. [Сверить суммы SHA-256](SHA256SUMS.txt) · [Страница релиза](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.1)
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.0/Mimi-1.0-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Скачать переносную версию Мими в ZIP"></a><br>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.1/Mimi-1.0.1-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Скачать переносную версию Мими в ZIP"></a><br>
   Без установки · 18,3 МиБ
 </p>
 
@@ -113,6 +114,7 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 <details>
 <summary><strong>Управление и решение частых проблем</strong></summary>
 
+- **Щелчки проходят сквозь Мими.** Обновление сохраняет твои настройки. Чтобы вернуть касания, нажми правой кнопкой на значок в трее и выбери **«Разрешить касания Мими»**.
 - **Мими не бежит за курсором.** В меню в трее выбери **«Режим → Игра»**, а в настройках включи **«Касания → Позвать Мими курсором»**. Сними галочки **«Без инициативы»** и **«Меньше движения»**.
 - **Мими падает с окна.** В меню в трее отключи **«Только пол (без посадки на окна)»**.
 - **Нужно сосредоточиться.** Нажми правой кнопкой на значок в трее и скрой Мими. Вернуть её можно из того же меню.
