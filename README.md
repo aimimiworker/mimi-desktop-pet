@@ -10,6 +10,10 @@ A little 3D companion who rides on your windows and naps while you work.</p>
   <strong>v1.0</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21.5 MiB
 </p>
 
+<p align="center">
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Windows installer and portable ZIP downloads on GitHub"><img src="https://img.shields.io/github/downloads/aimimiworker/mimi-desktop-pet/total?style=flat&amp;label=Total%20downloads&amp;labelColor=533529&amp;color=10755B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZmlsbD0iI2ZmZTNhNiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNiAxOGEzIDQuNS0yNCAxIDAtLjEgME0xMiAxMmEzLjYgNSAwIDEgMC0uMSAwTTIxIDExYTMuNiA1IDAgMSAwLS4xIDBNMjggMTZhMyA0LjUgMjAgMSAwLS4xIDBNNyAyM1ExNiAyIDI2IDIyUTMyIDMxIDIwIDI5UTE3IDI4IDEzIDMwUTIgMzMgNyAyM00xNyAyNkM3IDIwIDE1IDE3IDE3IDIwQzIwIDE2IDI2IDIwIDE3IDI2Ii8%2BPC9zdmc%2B" height="30" alt="Total Mimi downloads"></a>
+</p>
+
 ## Meet Mimi
 
 1. Run `MimiSetup-1.0.exe`. If Mimi is already running, choose **Quit** from her tray menu first.
@@ -68,6 +72,10 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 <p align="center">
   <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.0/MimiSetup-1.0.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
   <strong>v1.0</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21,5 МиБ
+</p>
+
+<p align="center">
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Скачивания установщика и переносного ZIP на GitHub"><img src="https://img.shields.io/github/downloads/aimimiworker/mimi-desktop-pet/total?style=flat&amp;label=%D0%92%D1%81%D0%B5%D0%B3%D0%BE%20%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&amp;labelColor=533529&amp;color=10755B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZmlsbD0iI2ZmZTNhNiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNiAxOGEzIDQuNS0yNCAxIDAtLjEgME0xMiAxMmEzLjYgNSAwIDEgMC0uMSAwTTIxIDExYTMuNiA1IDAgMSAwLS4xIDBNMjggMTZhMyA0LjUgMjAgMSAwLS4xIDBNNyAyM1ExNiAyIDI2IDIyUTMyIDMxIDIwIDI5UTE3IDI4IDEzIDMwUTIgMzMgNyAyM00xNyAyNkM3IDIwIDE1IDE3IDE3IDIwQzIwIDE2IDI2IDIwIDE3IDI2Ii8%2BPC9zdmc%2B" height="30" alt="Всего скачиваний Мими"></a>
 </p>
 
 ### Первое знакомство
