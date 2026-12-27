@@ -13,6 +13,6 @@
   <rect x="179" y="7" width="62" height="25" rx="12.5" fill="#ffedcb"/>
   <g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">
     <text x="107" y="24.5" fill="#fff7e7">Total downloads</text>
-    <text id="count" x="210" y="24.5" fill="#52492a">26</text>
+    <text id="count" x="210" y="24.5" fill="#52492a">30</text>
   </g>
 </svg>
