@@ -3,8 +3,14 @@ name: Mimi downloads
 on:
   release:
     types: [published]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/downloads.yml'
+      - 'README.md'
+      - 'update.json'
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
