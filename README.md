@@ -14,6 +14,19 @@ A little 3D companion who rides on your windows and naps while you work.</p>
   <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Windows installer and portable ZIP downloads on GitHub"><img src="https://img.shields.io/github/downloads/aimimiworker/mimi-desktop-pet/total?style=flat&amp;label=Total%20downloads&amp;labelColor=533529&amp;color=10755B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZmlsbD0iI2ZmZTNhNiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNiAxOGEzIDQuNS0yNCAxIDAtLjEgME0xMiAxMmEzLjYgNSAwIDEgMC0uMSAwTTIxIDExYTMuNiA1IDAgMSAwLS4xIDBNMjggMTZhMyA0LjUgMjAgMSAwLS4xIDBNNyAyM1ExNiAyIDI2IDIyUTMyIDMxIDIwIDI5UTE3IDI4IDEzIDMwUTIgMzMgNyAyM00xNyAyNkM3IDIwIDE1IDE3IDE3IDIwQzIwIDE2IDI2IDIwIDE3IDI2Ii8%2BPC9zdmc%2B" height="30" alt="Total Mimi downloads"></a>
 </p>
 
+<details>
+<summary align="center"><picture><img src="art/updates-en.png" width="196" alt="What’s new in Mimi 1.0.1"></picture></summary>
+
+### What’s new in 1.0.1
+
+- **Touch is on by default.** On a fresh install, you can drag Mimi, tap her nose or hold <kbd>Shift</kbd> and stroke her head right away.
+- **Mimi follows your Windows language on first launch.** She opens in Russian on Russian-language Windows and in English everywhere else.
+- **Updating from 1.0?** Your settings stay as you left them. If clicks pass through Mimi, right-click her tray icon and choose **Enable touch**.
+
+[Open the latest release →](https://github.com/aimimiworker/mimi-desktop-pet/releases/latest)
+
+</details>
+
 ## Meet Mimi
 
 1. Run `MimiSetup-1.0.1.exe`. If Mimi is already running, choose **Quit** from her tray menu first.
@@ -78,6 +91,19 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 <p align="center">
   <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Скачивания установщика и переносного ZIP на GitHub"><img src="https://img.shields.io/github/downloads/aimimiworker/mimi-desktop-pet/total?style=flat&amp;label=%D0%92%D1%81%D0%B5%D0%B3%D0%BE%20%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&amp;labelColor=533529&amp;color=10755B&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI%2BPHBhdGggZmlsbD0iI2ZmZTNhNiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNiAxOGEzIDQuNS0yNCAxIDAtLjEgME0xMiAxMmEzLjYgNSAwIDEgMC0uMSAwTTIxIDExYTMuNiA1IDAgMSAwLS4xIDBNMjggMTZhMyA0LjUgMjAgMSAwLS4xIDBNNyAyM1ExNiAyIDI2IDIyUTMyIDMxIDIwIDI5UTE3IDI4IDEzIDMwUTIgMzMgNyAyM00xNyAyNkM3IDIwIDE1IDE3IDE3IDIwQzIwIDE2IDI2IDIwIDE3IDI2Ii8%2BPC9zdmc%2B" height="30" alt="Всего скачиваний Мими"></a>
 </p>
+
+<details>
+<summary align="center"><picture><img src="art/updates-ru.png" width="196" alt="Что нового в Мими 1.0.1"></picture></summary>
+
+### Что нового в 1.0.1
+
+- **Касания включены по умолчанию.** С первого запуска Мими можно перетаскивать, трогать за нос и гладить по голове с зажатой клавишей <kbd>Shift</kbd>.
+- **Язык выбирается автоматически.** При первом запуске на русскоязычной Windows настройки откроются на русском, на остальных системах — на английском.
+- **Обновляешься с 1.0?** Твои настройки сохранятся. Если щелчки проходят сквозь Мими, нажми правой кнопкой на её значок в трее и выбери **«Разрешить касания Мими»**.
+
+[Открыть последний релиз →](https://github.com/aimimiworker/mimi-desktop-pet/releases/latest)
+
+</details>
 
 ### Первое знакомство
 
