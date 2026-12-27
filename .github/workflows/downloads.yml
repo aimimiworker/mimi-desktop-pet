@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
       - name: Count published Windows downloads
@@ -51,6 +51,10 @@ jobs:
               old = int(re.search(r'<text id="count"[^>]*>(\d+)</text>', svg)[1])
               if total < old:
                   sys.exit("Unexpected decrease. Check the release inventory.")
+              label = "Total downloads" if lang == "en" else "Всего скачиваний"
+              svg = re.sub(r'<title>[^<]*</title>', f'<title>{label} · {total}</title>', svg)
+              size = min(14, 69 / len(str(total)))
+              svg = re.sub(r'<text id="count"(?: font-size="[0-9.]+")?', f'<text id="count" font-size="{size:.1f}"', svg)
               svg = svg.replace(f">{old}</text>", f">{total}</text>")
               path.write_text(svg, encoding="utf-8")
           PY
