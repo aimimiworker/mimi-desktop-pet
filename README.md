@@ -1,53 +1,59 @@
 <p align="center"><strong>English</strong> &nbsp; · &nbsp; <a href="#по-русски">По-русски</a></p>
 
-<p align="center"><img src="art/meadow.png" width="100%" alt="Mimi Desktop Pet"></p>
+<p align="center"><img src="art/snowfall.png" width="100%" alt="Mimi Desktop Pet · Mimi waves in a snowy village under the holiday lights."></p>
 
-<p align="center"><strong>Wiggle your mouse. Mimi comes running.</strong><br>
-A little 3D companion who rides on your windows and naps while you work.</p>
+<p align="center"><strong>Mimi is home for the holidays.</strong><br>
+A little 3D desktop pet who runs over when you wiggle your mouse, rides on windows and naps while you work.</p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/MimiInstaller-1.0.4.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Download Mimi for Windows x64"></picture></a><br>
-  <strong>v1.0.4</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21.6 MiB
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.5/MimiInstaller-1.0.5.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Download Mimi for Windows x64"></picture></a><br>
+  <strong>v1.0.5</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21.9 MiB
 </p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Windows installer and ZIP downloads. In-app updates excluded since 1.0.4."><img src="art/downloads-en.svg" height="40" alt="Mimi downloads for Windows"></a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Windows installer and ZIP downloads. In-app updates excluded since 1.0.4."><img src="art/downloads-en.svg" height="36" alt="Mimi downloads for Windows"></a>
 </p>
 
 <p align="center">
-  <strong>⚠️ <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1">Linux &amp; macOS · Get the betas</a></strong><br>
-  Untested on real hardware. Mimi may fail to start. <a href="https://github.com/aimimiworker/mimi-desktop-pet/issues">Report a bug</a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.5-linux-macos-beta.1"><img src="art/platforms.png" width="192" alt="Download the Linux and macOS betas"></a><br>
+  ⚠️ <strong>Beta builds.</strong> Untested on real hardware. Mimi may fail to start. <a href="https://github.com/aimimiworker/mimi-desktop-pet/issues">Report a bug</a>
 </p>
 
 <details>
-<summary align="center"><picture><img src="art/updates-en.png" width="196" alt="What’s new in Mimi 1.0.4"></picture></summary>
+<summary align="center"><picture><img src="art/updates-en.png" width="174" alt="What’s new in Mimi 1.0.5"></picture></summary>
 
-### What’s new in 1.0.4
+### What’s new in 1.0.5
 
-**[Linux and macOS betas are now available.](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1)**
+**A red dress, a snowflake hat and a little gold bell.** The pom-pom bobs as Mimi runs, and her skirt settles over her knees when she sits.
 
-**Automatic updates now use a separate download.** If you have updates enabled, Mimi will pick up this release on startup. Your settings stay the same.
+The outfit is on by default. Turn off **Settings → Appearance → Holiday outfit** for the classic hoodie. Mimi remembers your choice when you restart.
 
-The README counter includes downloads of the public Windows installer and portable ZIP. It excludes in-app updates starting with 1.0.4. Earlier totals may include updates, and repeat downloads still count.
+If automatic updates are enabled, restart Mimi to check for this release. [Full release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.5)
 
 </details>
 
 ## Meet Mimi on Windows
 
-1. If Mimi is running, choose **Quit** from her tray menu. Then run `MimiInstaller-1.0.4.exe`.
+1. If Mimi is running, choose **Quit** from her tray menu. Then run `MimiInstaller-1.0.5.exe`.
 2. **Touch is on from the start.** Drag Mimi with the left mouse button or hold <kbd>Shift</kbd> while stroking her head.
 3. Left-click Mimi’s tray icon near the clock to adjust her size, language and sound levels. Open **Desktop → Updates** to manage automatic updates.
 
-**Windows may show an unknown publisher warning.** The installer and `Mimi.exe` use a self-signed development certificate. Keep Windows security enabled. [Check the SHA-256 hashes](SHA256SUMS.txt) · [Release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4)
+**Windows may show an unknown publisher warning.** The installer and `Mimi.exe` use a self-signed development certificate. Keep Windows security enabled. [Check the SHA-256 hashes](SHA256SUMS.txt) · [Release notes](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.5)
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/Mimi-1.0.4-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Download the portable ZIP"></a><br>
-  No installation needed · 18.3 MiB
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.5/Mimi-1.0.5-Windows-x64.zip"><img src="art/portable-en.png" width="172" alt="Download the portable ZIP"></a><br>
+  No installation needed · 19.5 MiB
 </p>
 
 For the portable edition, extract the **entire ZIP** and run `MimiDesk\Mimi.exe` inside the extracted folder.
 
 ## Try it on your desktop
+
+**Switch outfits.** Open **Appearance** in settings and toggle **Holiday outfit**. Mimi changes on the spot.
+
+<p align="center">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="art/outfit-en-still.webp"><img src="art/outfit-en.webp" width="100%" alt="Switching from the holiday dress to the classic hoodie and back."></picture>
+</p>
 
 **Call her over.** Move your pointer away from Mimi, shake it from side to side without clicking, then pause. When she reaches up, lift the pointer.
 
@@ -63,6 +69,8 @@ For the portable edition, extract the **entire ZIP** and run `MimiDesk\Mimi.exe`
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/pet-still.webp"><img src="art/pet.webp" width="49%" alt="Mimi leans into a head pat and smiles."></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ride-still.webp"><img src="art/ride.webp" width="49%" alt="Mimi rides on a window and falls asleep."></picture>
 </p>
+
+<sub>The Christmas pointer in these demos comes from a separate cursor pack. Mimi leaves your system pointer unchanged.</sub>
 
 <details>
 <summary><strong>Quick controls and troubleshooting</strong></summary>
@@ -85,52 +93,58 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 
 ## По-русски
 
-<p align="center"><strong>Потряси мышкой, и Мими прибежит к тебе.</strong><br>
-Она катается на окнах, тянется за курсором и дремлет рядом, пока ты работаешь.</p>
+<p align="center"><strong>Мими готова встречать Новый год.</strong><br>
+Маленькая 3D-спутница на рабочем столе. Прибегает, если потрясти мышкой, катается на окнах и дремлет рядом, пока ты работаешь.</p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/MimiInstaller-1.0.4.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
-  <strong>v1.0.4</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21,6 МиБ
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.5/MimiInstaller-1.0.5.exe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/download.png"><img src="art/download.webp" width="306" alt="Скачать установщик Мими для Windows x64"></picture></a><br>
+  <strong>v1.0.5</strong> &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; 21,9 МиБ
 </p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Загрузки установщика и ZIP для Windows. С версии 1.0.4 обновления из приложения исключены."><img src="art/downloads-ru.svg" height="40" alt="Скачивания Мими для Windows"></a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Загрузки установщика и ZIP для Windows. С версии 1.0.4 обновления из приложения исключены."><img src="art/downloads-ru.svg" height="36" alt="Скачивания Мими для Windows"></a>
 </p>
 
 <p align="center">
-  <strong>⚠️ <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1">Linux и macOS · Скачать бета-версии</a></strong><br>
-  На реальных компьютерах не проверено. Мими может не запуститься. <a href="https://github.com/aimimiworker/mimi-desktop-pet/issues">Сообщить об ошибке</a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.5-linux-macos-beta.1"><img src="art/platforms.png" width="192" alt="Скачать бета-версии для Linux и macOS"></a><br>
+  ⚠️ <strong>Бета-версии.</strong> На реальном оборудовании не проверены. Возможны сбои при запуске. <a href="https://github.com/aimimiworker/mimi-desktop-pet/issues">Сообщить об ошибке</a>
 </p>
 
 <details>
-<summary align="center"><picture><img src="art/updates-ru.png" width="196" alt="Что нового в Мими 1.0.4"></picture></summary>
+<summary align="center"><picture><img src="art/updates-ru.png" width="174" alt="Что нового в Мими 1.0.5"></picture></summary>
 
-### Что нового в 1.0.4
+### Что нового в 1.0.5
 
-**[Вышли бета-версии Мими для Linux и macOS.](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1)**
+**Красное платье, шапка со снежинкой и бубенчик.** Помпон покачивается на бегу, а когда Мими садится, юбка собирается над коленями.
 
-**Мими теперь скачивает обновления отдельно.** Если автообновление включено, Мими проверит наличие новой версии при запуске. Все настройки сохранятся.
+Наряд включён по умолчанию. Чтобы вернуть худи, выключи **Настройки → Внешний вид → Новогодний наряд**. Выбор сохранится и после перезапуска.
 
-Счётчик в README учитывает загрузки публичного установщика и ZIP для Windows. Начиная с 1.0.4 обновления из приложения в сумму не входят. В статистике прошлых версий могут быть автообновления. Повторные скачивания учитываются.
+Если включено автообновление, перезапусти Мими. [Подробнее о версии 1.0.5](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.5)
 
 </details>
 
 ### Первое знакомство с Мими в Windows
 
-1. Если Мими запущена, выбери **«Выход»** в её меню в трее. Затем запусти `MimiInstaller-1.0.4.exe`.
+1. Если Мими запущена, выбери **«Выход»** в её меню в трее. Затем запусти `MimiInstaller-1.0.5.exe`.
 2. **Касания включены с первого запуска.** Перетащи Мими левой кнопкой мыши или зажми <kbd>Shift</kbd> и погладь её по голове.
 3. Чтобы изменить размер, язык или громкость звуков, нажми левой кнопкой на значок Мими в трее рядом с часами. Управление автообновлением находится в разделе **«Рабочий стол → Обновления»**.
 
-**Windows может предупредить о неизвестном издателе.** Установщик и `Mimi.exe` подписаны самоподписанным сертификатом разработчика. Оставь защиту Windows включённой. [Сверить суммы SHA-256](SHA256SUMS.txt) · [Страница релиза](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4)
+**Windows может предупредить о неизвестном издателе.** Установщик и `Mimi.exe` подписаны самоподписанным сертификатом разработчика. Оставь защиту Windows включённой. [Сверить суммы SHA-256](SHA256SUMS.txt) · [Страница релиза](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.5)
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.4/Mimi-1.0.4-Windows-x64.zip"><img src="art/portable.png" width="154" alt="Скачать переносную версию Мими в ZIP"></a><br>
-  Без установки · 18,3 МиБ
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/download/v1.0.5/Mimi-1.0.5-Windows-x64.zip"><img src="art/portable-ru.png" width="172" alt="Скачать переносную версию Мими в ZIP"></a><br>
+  Без установки · 19,5 МиБ
 </p>
 
 Для запуска без установки распакуй **весь архив** и открой `MimiDesk\Mimi.exe` в распакованной папке.
 
 ### Попробуй на рабочем столе
+
+**Смени наряд.** В настройках открой **Внешний вид** и переключи **Новогодний наряд**. Мими переоденется сразу.
+
+<p align="center">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="art/outfit-ru-still.webp"><img src="art/outfit-ru.webp" width="100%" alt="Переключение с новогоднего платья на худи и обратно."></picture>
+</p>
 
 **Позови Мими.** Отведи курсор в сторону от неё, быстро подвигай мышкой влево и вправо без щелчков и остановись. Когда Мими потянется к курсору, подними его.
 
@@ -146,6 +160,8 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/pet-still.webp"><img src="art/pet.webp" width="49%" alt="Мими улыбается, когда её гладят по голове."></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ride-still.webp"><img src="art/ride.webp" width="49%" alt="Мими едет на краю окна и засыпает."></picture>
 </p>
+
+<sub>Новогодний курсор в роликах — из отдельного набора. Мими не меняет твой курсор.</sub>
 
 <details>
 <summary><strong>Управление и решение частых проблем</strong></summary>
@@ -166,6 +182,6 @@ Mimi Desktop Pet — неофициальный фанатский проект.
 
 </details>
 
-<p align="center"><a href="#meet-mimi">↑ English</a></p>
+<p align="center"><a href="#readme">↑ English</a></p>
 
 <p align="center">© 2026 aimimiworker · All rights reserved</p>
