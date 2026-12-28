@@ -1,4 +1,4 @@
-<p align="center"><strong>English</strong> &nbsp; · &nbsp; <a href="#по-русски">По-русски</a></p>
+<p align="center"><a name="english"></a><a href="#english"><img src="art/lang-en.png" height="29" alt="English"></a> &nbsp; <a href="#по-русски"><img src="art/lang-ru.png" height="29" alt="По-русски"></a></p>
 
 <p align="center"><img src="art/snowfall.png" width="100%" alt="Mimi Desktop Pet · Mimi waves in a snowy village under the holiday lights."></p>
 
@@ -73,7 +73,7 @@ For the portable edition, extract the **entire ZIP** and run `MimiDesk\Mimi.exe`
 <sub>The Christmas pointer in these demos comes from a separate cursor pack. Mimi leaves your system pointer unchanged.</sub>
 
 <details>
-<summary><strong>Quick controls and troubleshooting</strong></summary>
+<summary align="center"><picture><img src="art/help-en.png" width="157" alt="Quick controls and troubleshooting"></picture></summary>
 
 - **Clicks pass through Mimi.** Updates keep your preferences. Right-click her tray icon and select **Enable touch** to turn touch back on.
 - **She ignores the pointer.** Choose **Mode → Play** in the tray and enable **Touches → Call Mimi with the cursor** in settings. Leave **No initiative** and **Reduce motion** off.
@@ -83,7 +83,7 @@ For the portable edition, extract the **entire ZIP** and run `MimiDesk\Mimi.exe`
 </details>
 
 <details>
-<summary><strong>System requirements and usage</strong></summary>
+<summary align="center"><picture><img src="art/terms-en.png" width="257" alt="System requirements and usage"></picture></summary>
 
 Windows x64 with Direct3D 11. The settings window uses Microsoft Edge WebView2.
 
@@ -164,7 +164,7 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 <sub>Новогодний курсор в роликах — из отдельного набора. Мими не меняет твой курсор.</sub>
 
 <details>
-<summary><strong>Управление и решение частых проблем</strong></summary>
+<summary align="center"><picture><img src="art/help-ru.png" width="173" alt="Управление и решение частых проблем"></picture></summary>
 
 - **Щелчки проходят сквозь Мими.** Обновление сохраняет твои настройки. Чтобы вернуть касания, нажми правой кнопкой на значок в трее и выбери **«Разрешить касания Мими»**.
 - **Мими не бежит за курсором.** В меню в трее выбери **«Режим → Игра»**, а в настройках включи **«Касания → Позвать Мими курсором»**. Сними галочки **«Без инициативы»** и **«Меньше движения»**.
@@ -174,7 +174,7 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 </details>
 
 <details>
-<summary><strong>Системные требования и условия использования</strong></summary>
+<summary align="center"><picture><img src="art/terms-ru.png" width="257" alt="Системные требования и условия использования"></picture></summary>
 
 Windows x64 с поддержкой Direct3D 11. Для окна настроек нужен Microsoft Edge WebView2.
 
@@ -182,6 +182,6 @@ Mimi Desktop Pet — неофициальный фанатский проект.
 
 </details>
 
-<p align="center"><a href="#readme">↑ English</a></p>
+<p align="center"><a href="#english"><img src="art/lang-en.png" height="29" alt="English"></a></p>
 
 <p align="center">© 2026 aimimiworker · All rights reserved</p>
