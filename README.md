@@ -11,7 +11,12 @@ A little 3D companion who rides on your windows and naps while you work.</p>
 </p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Installer and ZIP downloads. In-app updates excluded since 1.0.4."><img src="art/downloads-en.svg" height="40" alt="Total Mimi downloads"></a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Windows installer and ZIP downloads. In-app updates excluded since 1.0.4."><img src="art/downloads-en.svg" height="40" alt="Mimi downloads for Windows"></a>
+</p>
+
+<p align="center">
+  <strong>⚠️ <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1">Linux &amp; macOS · Get the betas</a></strong><br>
+  Untested on real hardware. Mimi may fail to start. <a href="https://github.com/aimimiworker/mimi-desktop-pet/issues">Report a bug</a>
 </p>
 
 <details>
@@ -19,13 +24,15 @@ A little 3D companion who rides on your windows and naps while you work.</p>
 
 ### What’s new in 1.0.4
 
+**[Linux and macOS betas are now available.](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1)**
+
 **Automatic updates now use a separate download.** If you have updates enabled, Mimi will pick up this release on startup. Your settings stay the same.
 
-The README counter includes downloads of the public installer and portable ZIP. It excludes in-app updates starting with 1.0.4. Earlier totals may include updates, and repeat downloads still count.
+The README counter includes downloads of the public Windows installer and portable ZIP. It excludes in-app updates starting with 1.0.4. Earlier totals may include updates, and repeat downloads still count.
 
 </details>
 
-## Meet Mimi
+## Meet Mimi on Windows
 
 1. If Mimi is running, choose **Quit** from her tray menu. Then run `MimiInstaller-1.0.4.exe`.
 2. **Touch is on from the start.** Drag Mimi with the left mouse button or hold <kbd>Shift</kbd> while stroking her head.
@@ -87,7 +94,12 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 </p>
 
 <p align="center">
-  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Загрузки установщика и ZIP. С версии 1.0.4 обновления из приложения исключены."><img src="art/downloads-ru.svg" height="40" alt="Всего скачиваний Мими"></a>
+  <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases" title="Загрузки установщика и ZIP для Windows. С версии 1.0.4 обновления из приложения исключены."><img src="art/downloads-ru.svg" height="40" alt="Скачивания Мими для Windows"></a>
+</p>
+
+<p align="center">
+  <strong>⚠️ <a href="https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1">Linux и macOS · Скачать бета-версии</a></strong><br>
+  На реальных компьютерах не проверено. Мими может не запуститься. <a href="https://github.com/aimimiworker/mimi-desktop-pet/issues">Сообщить об ошибке</a>
 </p>
 
 <details>
@@ -95,13 +107,15 @@ Mimi Desktop Pet is an unofficial fan project. You may download, install and run
 
 ### Что нового в 1.0.4
 
+**[Вышли бета-версии Мими для Linux и macOS.](https://github.com/aimimiworker/mimi-desktop-pet/releases/tag/v1.0.4-linux-macos-beta.1)**
+
 **Мими теперь скачивает обновления отдельно.** Если автообновление включено, Мими проверит наличие новой версии при запуске. Все настройки сохранятся.
 
-Счётчик в README учитывает загрузки публичного установщика и ZIP. Начиная с 1.0.4 обновления из приложения в сумму не входят. В статистике прошлых версий могут быть автообновления. Повторные скачивания учитываются.
+Счётчик в README учитывает загрузки публичного установщика и ZIP для Windows. Начиная с 1.0.4 обновления из приложения в сумму не входят. В статистике прошлых версий могут быть автообновления. Повторные скачивания учитываются.
 
 </details>
 
-### Первое знакомство
+### Первое знакомство с Мими в Windows
 
 1. Если Мими запущена, выбери **«Выход»** в её меню в трее. Затем запусти `MimiInstaller-1.0.4.exe`.
 2. **Касания включены с первого запуска.** Перетащи Мими левой кнопкой мыши или зажми <kbd>Shift</kbd> и погладь её по голове.
